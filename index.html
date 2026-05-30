@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudo de Fontes Locais</title>
+  
+    /* TRUQUE DE VELOCIDADE: Baixa a fonte regular antes de carregar o resto do site */
+    
+    <link rel="preload" href="fontes/nasalization-rg.woff2" as="font" type="font/woff2" crossorigin>
+  
+    <link rel="stylesheet" href="style.css">
+  </head>
+  
+<body>
+
+  <!-- Menu de Âncoras Fixo -->
+  <header class="topo">
+    <h1>Laboratório de Layouts</h1>
+    <nav class="menu-ancoras">
+      <a href="#pag-1">1 Bloco</a>
+      <a href="#pag-2">2 Blocos</a>
+      <a href="#pag-3">3 Blocos</a>
+      <a href="#pag-4">4 Blocos</a>
+      <a href="#pag-5">5 Blocos</a>
+      <a href="#pag-6">6 Blocos</a>
+    </nav>
+  </header>
+
+  <main class="conteudo-principal">
+
+    <!-- PÁGINA 1: Apenas 1 Bloco Grande -->
+    <article id="pag-1" class="grupo-blocos grupo-1">
+      <section class="secao">
+        <img src="https://picsum.photos" alt="Item" class="secao-img">
+        <div class="secao-texto"><h3>Destaque Único</h3><p>Um bloco centralizado ocupando o espaço com elegância máxima.</p><span class="preco">R$ 99,00</span></div>
+      </section>
+    </article>
+
+    <!-- PÁGINA 2: 2 Blocos (Lado a Lado no PC) -->
+    <article id="pag-2" class="grupo-blocos grupo-2">
+      <section class="secao">
+        <img src="https://picsum.photos" alt="Item" class="secao-img">
+        <div class="secao-texto"><h3>Item A</h3><p>Primeiro bloco da dupla dinâmica.</p><span class="preco">R$ 150,00</span></div>
+      </section>
+      <section class="secao">
+        <img src="https://picsum.photos" alt="Item" class="secao-img">
+        <div class="secao-texto"><h3>Item B</h3><p>Segundo bloco dividindo o espaço horizontal da tela.</p><span class="preco">R$ 250,00</span></div>
+      </section>
+    </article>
+
+    <!-- PÁGINA 3: 3 Blocos (O padrão clássico) -->
+    <article id="pag-3" class="grupo-blocos grupo-3">
+      <section class="secao">
+        <img src="https://picsum.photos" alt="Item" class="secao-img">
+        <div class="secao-texto"><h3>Produto 1</h3><p>Trio essencial de produtos.</p><span class="preco">R$ 12,00</span></div>
+      </section>
+      <section class="secao">
+        <img src="https://picsum.photos" alt="Item" class="secao-img">
+        <div class="secao-texto"><h3>Produto 2</h3><p>Texto médio explicativo para testar alinhamento.</p><span class="preco">R$ 19,00</span></div>
+      </section>
+      <section class="secao">
+        <img src="https://picsum.photos" alt="Item" class="secao-img">
+        <div class="secao-texto"><h3>Produto 3</h3><p>Base alinhada.</p><span class="preco">R$ 35,00</span></div>
+      </section>
+    </article>
+
+    <!-- PÁGINA 4: 4 Blocos (Seu limite pretendido) -->
+    <article id="pag-4" class="grupo-blocos grupo-4">
+      <section class="secao">
+        <img src="https://picsum.photos" alt="Item" class="secao-img">
+        <div class="secao-texto"><h3>Card 1</h3><p>Quatro colunas.</p><span class="preco">R$ 5,00</span></div>
+      </section>
+      <section class="secao">
+        <img src="https://picsum.photos" alt="Item" class="secao-img">
+        <div class="secao-texto"><h3>Card 2</h3><p>Fica mais compacto na horizontal.</p><span class="preco">R$ 5,00</span></div>
+      </section>
+      <section class="secao">
+        <img src="https://picsum.photos" alt="Item" class="secao-img">
+        <div class="secao-texto"><h3>Card 3</h3><p>Visual limpo.</p><span class="preco">R$ 5,00</span></div>
+      </section>
+      <section class="secao">
+        <img src="https://picsum.photos0" alt="Item" class="secao-img">
+        <div class="secao-texto"><h3>Card 4</h3><p>Último do quarteto.</p><span class="preco">R$ 5,00</span></div>
+      </section>
+    </article>
+
+    <!-- PÁGINA 5: 5 Blocos (Aqui a largura aperta ou quebra linha) -->
+    <article id="pag-5" class="grupo-blocos grupo-5">
+      <div class="secao">
+        <img src="https://picsum.photos1" class="secao-img">
+        <div class="secao-texto"><h3>N1</h3><p>Item 1 de 5</p><span class="preco">R$10</span></div>
+      </div>
+      <div class="secao">
+        <img src="https://picsum.photos2" class="secao-img">
+        <div class="secao-texto"><h3>N2</h3><p>Item 2 de 5</p><span class="preco">R$10</span></div>
+      </div>
+      <div class="secao">
+        <img src="https://picsum.photos3" class="secao-img">
+        <div class="secao-texto"><h3>N3</h3><p>Item 3 de 5</p><span class="preco">R$10</span></div>
+      </div>
+      <div class="secao">
+        <img src="https://picsum.photos4" class="secao-img">
+        <div class="secao-texto"><h3>N4</h3><p>Item 4 de 5</p><span class="preco">R$10</span></div>
+      </div>
+      <div class="secao">
+        <img src="https://picsum.photos5" class="secao-img">
+        <div class="secao-texto"><h3>N5</h3><p>Item 5 de 5</p><span class="preco">R$10</span></div>
+      </div>
+    </article>
+
+    <!-- PÁGINA 6: 6 Blocos (A 'Maluquice' Máxima) -->
+    <article id="pag-6" class="grupo-blocos grupo-6">
+      <div class="secao"><img src="https://picsum.photos6" class="secao-img"><div class="secao-texto"><h3>X1</h3><p>Membro 1</p><span class="preco">R$1</span></div></div>
+      <div class="secao"><img src="https://picsum.photos7" class="secao-img"><div class="secao-texto"><h3>X2</h3><p>Membro 2</p><span class="preco">R$1</span></div></div>
+      <div class="secao"><img src="https://picsum.photos8" class="secao-img"><div class="secao-texto"><h3>X3</h3><p>Membro 3</p><span class="preco">R$1</span></div></div>
+      <div class="secao"><img src="https://picsum.photos9" class="secao-img"><div class="secao-texto"><h3>X4</h3><p>Membro 4</p><span class="preco">R$1</span></div></div>
+      <div class="secao"><img src="https://picsum.photos0" class="secao-img"><div class="secao-texto"><h3>X5</h3><p>Membro 5</p><span class="preco">R$1</span></div></div>
+      <div class="secao"><img src="https://picsum.photos1" class="secao-img"><div class="secao-texto"><h3>X6</h3><p>Membro 6</p><span class="preco">R$1</span></div></div>
+    </article>
+
+  </main>
+
+  <footer class="rodape">
+    <p>Laboratório Flexbox &copy; 2026 - Concluído com Sucesso.</p>
+  </footer>
+
+</body>
+</html>

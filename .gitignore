@@ -1,0 +1,7 @@
+# Ignora arquivos invisíveis do sistema operacional (lixo do Windows e Mac)
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Ignora a pasta de configurações ocultas do VS Code
+.vscode/

@@ -1,0 +1,321 @@
+/* ==========================================================================
+   1. RESET E COMPORTAMENTO GLOBAL
+   ========================================================================== */
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  /* body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+  } */
+
+
+/* ==========================================================================
+   1. REGISTRO COMPLETO DA NASALIZATION (4 VARIAÇÕES LOCAL)
+   ========================================================================== */
+
+/* --- REGULAR --- */
+@font-face {
+  font-family: 'Nasalization';
+  src: url('fonts/nasalization-rg.woff2') format('woff2');
+  font-weight: 400; /* 400 = Regular */
+  font-style: normal;
+  font-display: swap;
+}
+
+/* --- REGULAR ITÁLICA --- */
+@font-face {
+  font-family: 'Nasalization';
+  src: url('fonts/nasalization-rg-it.woff2') format('woff2');
+  font-weight: 400; 
+  font-style: italic; /* Indica que este arquivo é a versão itálica */
+  font-display: swap;
+}
+
+/* --- BOLD (NEGRITO) --- */
+@font-face {
+  font-family: 'Nasalization';
+  src: url('fonts/nasalization-bd.woff2') format('woff2');
+  font-weight: 700; /* 700 = Bold/Negrito */
+  font-style: normal;
+  font-display: swap;
+}
+
+/* --- BOLD ITÁLICA --- */
+@font-face {
+  font-family: 'Nasalization';
+  src: url('fonts/nasalization-bd-it.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ==========================================================================
+   2. APLICAÇÃO INTELIGENTE NO LAYOUT
+   ========================================================================== */
+body {
+  font-family: sans-serif; /* Fonte padrão do sistema para os textos longos */
+}
+
+/* Títulos normais usam o arquivo Regular */
+.topo h1, 
+.secao-texto h3 {
+  font-family: 'Nasalization', sans-serif;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+/* O preço usa automaticamente o arquivo Bold (700) */
+.preco {
+  font-family: 'Nasalization', sans-serif;
+  font-weight: 700; 
+  color: #007bff;
+}
+
+/* Se você usar a tag <em> ou <i> dentro de um título, ele puxará o arquivo Itálico sozinho */
+.secao-texto h3 em {
+  font-style: italic;
+}
+
+
+
+
+
+  
+  /* ==========================================================================
+     2. HEADER FIXO (MENU)
+     ========================================================================== */
+  .topo {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+  
+  .topo h1 {
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+  }
+  
+  .menu-ancoras {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .menu-ancoras a {
+    color: #fff;
+    text-decoration: none;
+    background-color: #555;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    transition: background 0.3s;
+  }
+  
+  .menu-ancoras a:hover {
+    background-color: #007bff;
+  }
+  
+  /* ==========================================================================
+     3. CONTAINER PRINCIPAL E BASE DOS GRUPOS (CELULAR)
+     ========================================================================== */
+  .conteudo-principal {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 40px; /* Pequeno espaçamento no celular */
+    padding: 10px;
+  }
+  /*
+  .grupo-blocos {
+    display: flex;
+    flex-direction: column; /* Celular: Lista vertical pura *
+    gap: 15px;
+    padding: 20px;
+    background-color: #e9e9e9;
+    border-radius: 12px;
+    width: 100%;
+  }
+*/
+
+
+  .grupo-blocos {
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;
+    padding: 20px;
+    background-color: #e9e9e9;
+    border-radius: 12px;
+    width: 100%;
+  
+    /* COLOQUE ESTA LINHA AQUI (GLOBAL): */
+    scroll-margin-top: 130px; /* Um valor um pouco maior para celulares, pois o menu pode ocupar mais linhas */
+  }
+  
+
+  
+  /* Cores de fundo diferentes para você distinguir claramente as páginas */
+  .grupo-1 { background-color: #ffe6e6; }
+  .grupo-2 { background-color: #e6f2ff; }
+  .grupo-3 { background-color: #e6ffe6; }
+  .grupo-4 { background-color: #fff9e6; }
+  .grupo-5 { background-color: #f3e6ff; }
+  .grupo-6 { background-color: #e6ffff; }
+  
+  /* Estilo Base dos Cards */
+  .secao {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: row; /* Foto na esquerda, texto na direita no celular */
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .secao-img {
+    width: 70px;
+    height: 70px;
+    border-radius: 6px;
+    object-fit: cover;
+  }
+  
+  .secao-texto {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .secao-texto h3 {
+    font-size: 1rem;
+    color: #333;
+  }
+  
+  .secao-texto p {
+    color: #666;
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+  }
+  
+  .preco {
+    font-weight: bold;
+    color: #007bff;
+    font-size: 1rem;
+  }
+  
+  
+
+
+
+  /* ==========================================================================
+   4. RESPONSIVIDADE CORRIGIDA PARA COMPUTADORES (MÍNIMO 900PX)
+   ========================================================================== */
+
+
+ /*
+   @media (min-width: 900px) {
+ 
+  .conteudo-principal {
+    gap: 0; /* Remove vãos entre as páginas no PC para o encaixe ser perfeito 
+    padding: 0;
+  }*/
+
+
+
+
+  @media (min-width: 900px) {
+    /* ... outras regras ... */
+  
+    .grupo-blocos {
+      /* ... outras regras ... */
+      
+      /* AJUSTE O VALOR AQUI DENTRO DO PC: */
+      scroll-margin-top: 74px; /* Altura exata do menu no computador */
+    }
+  }
+  
+
+
+  .grupo-blocos {
+    flex-direction: row;       /* Alinha os blocos horizontalmente */
+    flex-wrap: wrap;           /* Permite quebrar linha se a tela encolher */
+    justify-content: center;   /* Mantém o grupo centralizado na tela */
+    align-items: center;       /* Centraliza o grupo verticalmente na tela */
+    border-radius: 0;          /* Remove bordas para parecer páginas contínuas */
+    
+    /* MÁGICA DA TELA CHEIA: Só aplica se o conteúdo couber na tela. 
+       Se a tela ficar muito baixa ou estreita, ele expande naturalmente sem quebrar. */
+    min-height: calc(100vh - 74px); 
+    scroll-margin-top: 74px;   /* Crava o alinhamento perfeito no menu fixo */
+    padding: 40px;
+  }
+
+
+
+
+  
+
+  /* Mudança para formato Card Vertical no PC */
+  .secao {
+    flex-direction: column; 
+    align-items: flex-start;
+    /* CORREÇÃO: Mudamos de 'height' para 'min-height'. 
+       O card tem no mínimo 340px, mas se o texto precisar de mais espaço ao encolher a tela, o card cresce em vez de quebrar! */
+    min-height: 340px; 
+    height: auto; 
+  }
+
+  .secao-img {
+    width: 100%;
+    height: 140px;
+  }
+
+  .secao-texto p {
+    flex: 1; /* Mantém o preço alinhado na base do card */
+  }
+
+  /* CONTROLE MATEMÁTICO DA LARGURA DE CADA PÁGINA */
+  .grupo-1 .secao { flex: 0 1 500px; }
+  .grupo-2 .secao { flex: 0 1 400px; }
+  .grupo-3 .secao { flex: 0 1 320px; }
+  .grupo-4 .secao { flex: 0 1 240px; }
+  
+  /* Nas páginas de 5 e 6 blocos, permitimos que eles quebrem em linhas 
+     perfeitas de forma organizada antes de virar o layout de celular */
+  .grupo-5 .secao { flex: 0 1 220px; }
+  .grupo-6 .secao { flex: 0 1 200px; }
+}
+
+
+
+
+
+  
+  /* ==========================================================================
+     5. RODAPÉ CORRIGIDO (COMPORTA-SE COMO UMA SEÇÃO NORMAL NO FINAL)
+     ========================================================================== */
+  .rodape {
+    background-color: #222;
+    color: #aaa;
+    padding: 25px;
+    text-align: center;
+    font-size: 0.9rem;
+  }
+  
